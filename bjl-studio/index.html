@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>别蕉绿鸭工作室 BJL Studio · 让品牌别再蕉绿</title>
+<meta name="description" content="别蕉绿鸭工作室 BJL Studio，一间把品牌视觉、动态设计与前端交互揉在一起的小工作室。品牌设计 / 官网开发 / 动效影像 / IP 插画。">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= 开场加载 ================= -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-glow"></div>
+  <div class="loader-stage">
+    <div class="loader-ring"></div>
+    <img class="loader-logo" src="assets/logo.webp" alt="别蕉绿鸭工作室 Logo">
+    <div class="loader-word">
+      <span>BJL</span><span>STUDIO</span>
+    </div>
+    <div class="loader-bar"><i id="loaderBar"></i></div>
+    <div class="loader-count"><b id="loaderCount">00</b><em>%</em></div>
+  </div>
+  <div class="loader-curtain"></div>
+</div>
+
+<!-- ================= 全局装饰 ================= -->
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="scroll-progress"><i id="scrollBar"></i></div>
+
+<!-- ================= 导航 ================= -->
+<header class="nav" id="nav">
+  <a class="nav-brand" href="#home" data-magnetic>
+    <img src="assets/logo.webp" alt="BJL Studio" class="nav-logo">
+    <span class="nav-name">别蕉绿鸭<span class="nav-en">BJL STUDIO</span></span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#about"><i>01</i>关于</a>
+    <a href="#services"><i>02</i>服务</a>
+    <a href="#works"><i>03</i>作品</a>
+    <a href="#team"><i>04</i>团队</a>
+    <a href="#contact"><i>05</i>联系</a>
+  </nav>
+  <div class="nav-right">
+    <a class="btn btn-mini" href="#contact" data-magnetic><span>聊聊项目</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+      <i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= 首屏 ================= -->
+<section class="hero snap" id="home">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="orb orb-1" data-parallax="0.06"></div>
+    <div class="orb orb-2" data-parallax="-0.04"></div>
+    <div class="orb orb-3" data-parallax="0.09"></div>
+    <div class="grid-lines"></div>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow" data-reveal>
+        <span class="dot"></span>VISUAL / MOTION / CODE
+      </div>
+      <h1 class="hero-title">
+        <span class="line"><span data-split data-reveal>让品牌</span></span>
+        <span class="line"><span data-split data-reveal class="grad">别再蕉绿</span></span>
+      </h1>
+      <p class="hero-sub" data-reveal>
+        我们是一间把<b>品牌视觉</b>、<b>动态设计</b>与<b>前端交互</b>揉进同一张工作台的小工作室。
+        不做流水线模板，只做被记住的那一下。
+      </p>
+      <div class="hero-actions" data-reveal>
+        <a class="btn btn-primary" href="#works" data-magnetic>
+          <span>看看作品</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#contact" data-magnetic><span>开始合作</span></a>
+      </div>
+      <ul class="hero-meta" data-reveal>
+        <li><b>品牌视觉</b><span>Brand Identity</span></li>
+        <li><b>动态与交互</b><span>Motion &amp; Web</span></li>
+        <li><b>自研交付</b><span>In-house build</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-stage" data-reveal>
+      <div class="stage-rings" aria-hidden="true">
+        <span class="ring ring-1"></span>
+        <span class="ring ring-2"></span>
+        <span class="ring ring-3"></span>
+        <span class="ring-dash"></span>
+      </div>
+      <div class="stage-logo" id="stageLogo" data-tilt>
+        <div class="logo-halo"></div>
+        <img src="assets/logo.webp" alt="别蕉绿鸭工作室 IP 形象">
+      </div>
+      <div class="stage-tag tag-a" data-parallax="0.12">BRAND</div>
+      <div class="stage-tag tag-b" data-parallax="-0.09">MOTION</div>
+      <div class="stage-tag tag-c" data-parallax="0.16">WEB</div>
+      <div class="stage-sticker">别再蕉绿 · DON'T PANIC</div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>品牌视觉 Brand Identity</span><i>●</i>
+      <span>动态设计 Motion Design</span><i>●</i>
+      <span>官网开发 Web Development</span><i>●</i>
+      <span>影像制作 Film &amp; Edit</span><i>●</i>
+      <span>IP 插画 Illustration</span><i>●</i>
+      <span>品牌视觉 Brand Identity</span><i>●</i>
+      <span>动态设计 Motion Design</span><i>●</i>
+      <span>官网开发 Web Development</span><i>●</i>
+      <span>影像制作 Film &amp; Edit</span><i>●</i>
+      <span>IP 插画 Illustration</span><i>●</i>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true"><span>SCROLL</span><i></i></div>
+</section>
+
+<!-- ================= 关于 ================= -->
+<section class="about snap" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-label" data-reveal><i>01</i>关于工作室 / ABOUT</div>
+      <h2 class="sec-title" data-split data-reveal>一间不太安分的<br><span class="grad">小工作室</span></h2>
+      <p class="sec-desc" data-reveal>
+        这只头顶香蕉的鸭子，原本是个玩笑——"别蕉绿"就是"别焦虑"——后来成了我们做事的底色：
+        把复杂的问题拆开，把无聊的界面救活，把客户的焦虑接过来自己消化。
+      </p>
+    </div>
+
+    <div class="bento" id="bento">
+      <article class="tile tile-feature" data-reveal data-tilt>
+        <div class="tile-glow"></div>
+        <div class="tile-top">
+          <span class="tile-kicker">WHO WE ARE</span>
+          <img src="assets/logo.webp" alt="" class="tile-logo">
+        </div>
+        <h3>让品牌在被看见的<br>第一眼就站住脚</h3>
+        <p>我们相信记忆点来自细节：一个恰到好处的留白、一次精准的缓动曲线、一句不啰嗦的文案。工作室由设计师、动效师、前端工程师组成，从策略到上线一条线走完，不转包、不套模板。</p>
+        <div class="tile-foot">
+          <span class="pill">品牌策略</span><span class="pill">视觉系统</span><span class="pill">官网落地</span>
+        </div>
+      </article>
+
+      <article class="tile tile-stat" data-reveal data-tilt>
+        <div class="tile-glow"></div>
+        <b class="stat-num stat-word">全流程</b>
+        <span class="stat-label">策略 · 设计 · 动效 · 代码<br><em>One team, end to end</em></span>
+      </article>
+
+      <article class="tile tile-stat" data-reveal data-tilt>
+        <div class="tile-glow"></div>
+        <b class="stat-num stat-word">自己上手</b>
+        <span class="stat-label">核心环节不转包<br><em>Made in-house</em></span>
+      </article>
+
+      <article class="tile tile-list" data-reveal data-tilt>
+        <div class="tile-glow"></div>
+        <span class="tile-kicker">HOW WE WORK</span>
+        <ol class="steps">
+          <li><i>聊</i><div><b>先听见真问题</b><span>一次不赶时间的深聊，比一堆 brief 更有效。</span></div></li>
+          <li><i>画</i><div><b>两版方向对撞</b><span>给你能选的方向，而不是唯一答案。</span></div></li>
+          <li><i>做</i><div><b>做到能上线为止</b><span>设计稿、动效、代码一起交付。</span></div></li>
+        </ol>
+      </article>
+
+      <article class="tile tile-quote" data-reveal data-tilt>
+        <div class="tile-glow"></div>
+        <span class="quote-mark">“</span>
+        <p>说不清的品牌气质，得先被翻译成看得见的样子，再谈好不好看。</p>
+        <div class="quote-by"><b>我们的偏见</b><span>Working principle</span></div>
+      </article>
+
+      <article class="tile tile-tags" data-reveal data-tilt>
+        <div class="tile-glow"></div>
+        <span class="tile-kicker">TOOLBOX</span>
+        <div class="tag-cloud">
+          <span>Figma</span><span>After Effects</span><span>Cinema 4D</span>
+          <span>Three.js</span><span>GSAP</span><span>WebGL</span>
+          <span>Illustrator</span><span>Blender</span><span>DaVinci</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 服务 ================= -->
+<section class="services snap" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-label" data-reveal><i>02</i>服务能力 / SERVICES</div>
+      <h2 class="sec-title" data-split data-reveal>能做的，<span class="grad">刚好六件</span></h2>
+      <p class="sec-desc" data-reveal>把鼠标放上去，卡片会翻过来告诉你里面装了什么。</p>
+    </div>
+
+    <div class="flip-grid">
+      <div class="flip" data-reveal tabindex="0" role="group" aria-label="品牌视觉设计">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="svc-no">01</span>
+            <svg class="svc-ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M24 9v30M9 24h30" stroke="currentColor" stroke-width="1.4"/><circle cx="24" cy="24" r="5" fill="currentColor"/></svg>
+            <h3>品牌视觉设计</h3>
+            <span class="svc-en">Brand Identity</span>
+            <span class="flip-hint">悬停翻转 ↻</span>
+          </div>
+          <div class="flip-face flip-back">
+            <p>从命名、logo、字体到应用延展，建立一套能自我复制的视觉语言。交付包含规范手册与可编辑源文件。</p>
+            <ul><li>LOGO / VI 系统</li><li>品牌字体与色板</li><li>包装与物料</li></ul>
+            <span class="svc-cta">报价按需求定制 →</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip" data-reveal tabindex="0" role="group" aria-label="动态视觉与动效">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="svc-no">02</span>
+            <svg class="svc-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 30c6-16 22-16 28 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="14" cy="20" r="2.4" fill="currentColor"/><circle cx="24" cy="16" r="2.4" fill="currentColor"/><circle cx="34" cy="20" r="2.4" fill="currentColor"/></svg>
+            <h3>动态视觉与动效</h3>
+            <span class="svc-en">Motion &amp; Animation</span>
+            <span class="flip-hint">悬停翻转 ↻</span>
+          </div>
+          <div class="flip-face flip-back">
+            <p>品牌片头、产品演示、界面微交互。我们研究缓动曲线，也研究观众在第几秒会眨眼。</p>
+            <ul><li>Logo 动效演绎</li><li>产品演示影片</li><li>Lottie / Web 动效</li></ul>
+            <span class="svc-cta">报价按需求定制 →</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip" data-reveal tabindex="0" role="group" aria-label="官网与交互开发">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="svc-no">03</span>
+            <svg class="svc-ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="11" width="30" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9 19h30M16 15h.01M21 15h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M19 26l-4 4 4 4M29 26l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>官网与交互开发</h3>
+            <span class="svc-en">Web &amp; Interactive</span>
+            <span class="flip-hint">悬停翻转 ↻</span>
+          </div>
+          <div class="flip-face flip-back">
+            <p>手写前端，不用模板站。滚动叙事、WebGL 场景、3D 产品展示，兼顾首屏速度与移动端体验。</p>
+            <ul><li>响应式官网</li><li>滚动与视差叙事</li><li>性能与 SEO 优化</li></ul>
+            <span class="svc-cta">报价按需求定制 →</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip" data-reveal tabindex="0" role="group" aria-label="影像拍摄与剪辑">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="svc-no">04</span>
+            <svg class="svc-ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="16" width="22" height="17" rx="4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M30 22l10-5v15l-10-5z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="19" cy="24.5" r="3" fill="currentColor"/></svg>
+            <h3>影像拍摄与剪辑</h3>
+            <span class="svc-en">Film &amp; Edit</span>
+            <span class="flip-hint">悬停翻转 ↻</span>
+          </div>
+          <div class="flip-face flip-back">
+            <p>小团队快节奏拍摄，流程短、反馈快。含分镜、灯光、收音、调色与字幕包装。</p>
+            <ul><li>品牌形象片</li><li>产品短视频</li><li>访谈与纪录</li></ul>
+            <span class="svc-cta">报价按需求定制 →</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip" data-reveal tabindex="0" role="group" aria-label="IP 角色与插画">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="svc-no">05</span>
+            <svg class="svc-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c7 0 12 5 12 12 0 8-5 13-12 13S12 32 12 24c0-7 5-12 12-12z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="20" cy="24" r="1.8" fill="currentColor"/><circle cx="28" cy="24" r="1.8" fill="currentColor"/><path d="M21 30c2 1.6 4 1.6 6 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <h3>IP 角色与插画</h3>
+            <span class="svc-en">Character &amp; Illustration</span>
+            <span class="flip-hint">悬停翻转 ↻</span>
+          </div>
+          <div class="flip-face flip-back">
+            <p>给品牌养一只自己的小动物。从角色设定、表情包到周边延展，让 IP 真正能被用起来。</p>
+            <ul><li>角色设定三视图</li><li>表情包 / 贴纸</li><li>周边与包装延展</li></ul>
+            <span class="svc-cta">报价按需求定制 →</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip" data-reveal tabindex="0" role="group" aria-label="社媒内容与运营">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <span class="svc-no">06</span>
+            <svg class="svc-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 34V22M22 34V14M32 34v-8M40 34H8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="22" cy="14" r="2.6" fill="currentColor"/></svg>
+            <h3>社媒内容与运营</h3>
+            <span class="svc-en">Content &amp; Social</span>
+            <span class="flip-hint">悬停翻转 ↻</span>
+          </div>
+          <div class="flip-face flip-back">
+            <p>按月产出的图文与短视频内容包，帮品牌在小红书、视频号、Instagram 保持同一副好看的样子。</p>
+            <ul><li>月度内容排期</li><li>视觉模板套件</li><li>数据复盘</li></ul>
+            <span class="svc-cta">按周期排期 · 报价定制 →</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 作品 ================= -->
+<section class="works snap" id="works">
+  <div class="wrap">
+    <div class="sec-head sec-head-row">
+      <div>
+        <div class="sec-label" data-reveal><i>03</i>作品 / SELECTED WORKS</div>
+        <h2 class="sec-title" data-split data-reveal>把屏幕<span class="grad">拧一下</span></h2>
+      </div>
+      <p class="sec-desc sec-desc-right" data-reveal>
+        六组视觉实验。把鼠标移到任意一张图上，画面会跟着你的手扭转、流动——这是我们在页面里最常用的手感实验。
+      </p>
+    </div>
+
+    <div class="work-grid" id="workGrid">
+      <article class="work work-lg" data-reveal data-seed="11" data-art="poster">
+        <canvas></canvas>
+        <div class="work-veil"></div>
+        <div class="work-info">
+          <span class="work-tag">品牌视觉 / 包装</span>
+          <h3>视觉识别实验 <em>Identity Study</em></h3>
+          <p>从配色、字重到包装结构的一次完整推演。</p>
+        </div>
+        <span class="work-idx">01</span>
+      </article>
+
+      <article class="work" data-reveal data-seed="27" data-art="orb">
+        <canvas></canvas>
+        <div class="work-veil"></div>
+        <div class="work-info">
+          <span class="work-tag">官网 / WebGL</span>
+          <h3>空间叙事实验 <em>Spatial Study</em></h3>
+          <p>把结构拆开，在浏览器里重新组装成像。</p>
+        </div>
+        <span class="work-idx">02</span>
+      </article>
+
+      <article class="work" data-reveal data-seed="43" data-art="type">
+        <canvas></canvas>
+        <div class="work-veil"></div>
+        <div class="work-info">
+          <span class="work-tag">动态 / 片头</span>
+          <h3>动态图形实验 <em>Motion Study</em></h3>
+          <p>让声音变成可以看得见的节奏。</p>
+        </div>
+        <span class="work-idx">03</span>
+      </article>
+
+      <article class="work work-wide" data-reveal data-seed="58" data-art="wave">
+        <canvas></canvas>
+        <div class="work-veil"></div>
+        <div class="work-info">
+          <span class="work-tag">IP 角色 / 周边</span>
+          <h3>角色设定实验 <em>Character Study</em></h3>
+          <p>给我们自己的鸭子做一套表情、贴纸与周边的样子。</p>
+        </div>
+        <span class="work-idx">04</span>
+      </article>
+
+      <article class="work" data-reveal data-seed="72" data-art="grid">
+        <canvas></canvas>
+        <div class="work-veil"></div>
+        <div class="work-info">
+          <span class="work-tag">界面 / 交互</span>
+          <h3>界面交互实验 <em>Interface Study</em></h3>
+          <p>把一次呼吸的节奏，写进屏幕里的反馈。</p>
+        </div>
+        <span class="work-idx">05</span>
+      </article>
+
+      <article class="work" data-reveal data-seed="86" data-art="poster">
+        <canvas></canvas>
+        <div class="work-veil"></div>
+        <div class="work-info">
+          <span class="work-tag">影像 / 调色</span>
+          <h3>影像调色实验 <em>Film Study</em></h3>
+          <p>一段关于山野与光线的画面练习。</p>
+        </div>
+        <span class="work-idx">06</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 团队 ================= -->
+<section class="team snap" id="team">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-label" data-reveal><i>04</i>团队 / THE FLOCK</div>
+      <h2 class="sec-title" data-split data-reveal>四只<span class="grad">不太一样的鸭子</span></h2>
+      <p class="sec-desc" data-reveal>点击或悬停卡片翻面，背面写着我们各自最擅长的那件事。</p>
+    </div>
+
+    <div class="team-grid">
+      <div class="flip flip-member" data-reveal tabindex="0" role="group" aria-label="创意总监">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <div class="avatar av-1"><span>创</span></div>
+            <h3>创意总监</h3>
+            <span class="member-role">Creative Director</span>
+            <span class="flip-hint">翻转 ↻</span>
+          </div>
+          <div class="flip-face flip-back">
+            <p>把一个模糊的商业目标，翻译成一句能被记住的视觉主张。</p>
+            <ul><li>品牌策略</li><li>视觉方向</li><li>提案沟通</li></ul>
+            <span class="member-mail">岗位定位 · 创意方向</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip flip-member" data-reveal tabindex="0" role="group" aria-label="动效设计师">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <div class="avatar av-2"><span>动</span></div>
+            <h3>动效设计师</h3>
+            <span class="member-role">Motion Designer</span>
+            <span class="flip-hint">翻转 ↻</span>
+          </div>
+          <div class="flip-face flip-back">
+            <p>相信缓动曲线是有性格的，最擅长让静止的 logo 学会呼吸。</p>
+            <ul><li>After Effects</li><li>3D / C4D</li><li>声音设计</li></ul>
+            <span class="member-mail">岗位定位 · 动效方向</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip flip-member" data-reveal tabindex="0" role="group" aria-label="前端工程师">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <div class="avatar av-3"><span>前</span></div>
+            <h3>前端工程师</h3>
+            <span class="member-role">Front-end Dev</span>
+            <span class="flip-hint">翻转 ↻</span>
+          </div>
+          <div class="flip-face flip-back">
+            <p>把设计稿当成承诺书的人。负责让那些看起来"做不出来"的效果，在手机上也不掉帧。</p>
+            <ul><li>WebGL / Three.js</li><li>性能优化</li><li>交互动效</li></ul>
+            <span class="member-mail">岗位定位 · 工程方向</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip flip-member" data-reveal tabindex="0" role="group" aria-label="插画与 IP">
+        <div class="flip-inner">
+          <div class="flip-face flip-front">
+            <div class="avatar av-4"><span>绘</span></div>
+            <h3>插画与 IP</h3>
+            <span class="member-role">Illustrator</span>
+            <span class="flip-hint">翻转 ↻</span>
+          </div>
+          <div class="flip-face flip-back">
+            <p>画角色之前会先给它写一份小传，再决定它笑起来嘴角歪几度。</p>
+            <ul><li>角色设定</li><li>商业插画</li><li>周边延展</li></ul>
+            <span class="member-mail">岗位定位 · 插画方向</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 联系 ================= -->
+<section class="contact snap" id="contact">
+  <div class="contact-bg" aria-hidden="true">
+    <div class="orb orb-4" data-parallax="0.07"></div>
+    <div class="contact-logo"><img src="assets/logo.webp" alt=""></div>
+  </div>
+  <div class="wrap">
+    <div class="sec-label" data-reveal><i>05</i>联系 / SAY HI</div>
+    <h2 class="contact-title" data-split data-reveal>要不要，一起做点<br><span class="grad">不蕉绿的事</span></h2>
+    <p class="contact-sub" data-reveal>告诉我们你在做什么、卡在哪里。留几句下来，我们从你的问题开始聊。</p>
+
+    <div class="contact-grid">
+      <div class="contact-side" data-reveal>
+        <div class="contact-row contact-row-static">
+          <span class="cr-label">合作方式</span>
+          <span class="cr-value">项目制 / 长期陪跑，按需求定范围</span>
+        </div>
+        <div class="contact-row contact-row-static">
+          <span class="cr-label">协作节奏</span>
+          <span class="cr-value">线上会议 + 文档同步，节点对齐</span>
+        </div>
+        <div class="contact-row contact-row-static">
+          <span class="cr-label">交付内容</span>
+          <span class="cr-value">设计源文件 · 动效工程 · 上线代码</span>
+        </div>
+        <div class="contact-row contact-row-static">
+          <span class="cr-label">怎么开始</span>
+          <span class="cr-value">填好表单，说说你想做的事</span>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" data-reveal novalidate>
+        <div class="field">
+          <label for="fname">怎么称呼你</label>
+          <input id="fname" name="name" type="text" placeholder="你的名字 / 公司" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="fmail">回信地址</label>
+          <input id="fmail" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="ftype">想做的类型</label>
+          <div class="select-wrap">
+            <select id="ftype" name="type">
+              <option>品牌视觉设计</option>
+              <option>官网 / 交互开发</option>
+              <option>动态视觉 / 影像</option>
+              <option>IP 角色与插画</option>
+              <option>还没想好，先聊聊</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="fmsg">简单说两句</label>
+          <textarea id="fmsg" name="msg" rows="3" placeholder="项目背景、期望上线时间、预算范围（可留空）"></textarea>
+        </div>
+        <button class="btn btn-primary btn-submit" type="submit" data-magnetic>
+          <span>生成需求摘要</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="form-note">点击后会校验称呼与邮箱，并把需求摘要复制到剪贴板。</p>
+      </form>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <img src="assets/logo.webp" alt="别蕉绿鸭工作室">
+        <div>
+          <b>别蕉绿鸭工作室</b>
+          <span>BJL STUDIO · Don't Panic</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <span>© 2026 BJL Studio. 保留所有权利。</span>
+        <span>配色取自我们的鸭子：清新绿 · 香蕉黄</span>
+      </div>
+    </footer>
+  </div>
+</section>
+
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="main.js"></script>
+</body>
+</html>
