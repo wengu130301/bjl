@@ -30,7 +30,7 @@ bjl-studio/
 │  ├─ game-chara.webp     角色立绘（900×900，页面引用）
 │  └─ game-chara.jpg      角色立绘 JPG 备份（未引用）
 └─ downloads/
-   └─ yichuchang-1.apk   《异畜场·壹》v1.4 安装包（约 32.5 MB）
+   └─ yichuchang-1.apk   《异畜场·壹》v1.4 安装包本地备份（约 32.5 MB，页面已改为 GitHub 下载，未引用）
 ```
 
 ## 特效清单
@@ -47,8 +47,9 @@ bjl-studio/
 
 - 位置：作品区之后、团队区之前，导航编号 04；团队、联系顺延为 05、06。
 - 内容：主视觉大图（占满整行，保留原始 1600×845 构图）、角色立绘、规格面板（平台 Android / 版本 v1.4 / 安装包约 32.5 MB）与下载按钮。
-- 下载：链接指向 `downloads/yichuchang-1.apk`，带 `download="异畜场·壹_v1.4.apk"` 属性与磁性吸附悬停反馈；按钮下方提示「Android 安装包 · 需允许安装未知来源应用」。
-- 说明：`download` 属性在 `http(s)` 打开时按中文名保存；部分浏览器以 `file://` 直接双击打开时会忽略该属性、改用磁盘上的物理文件名 `yichuchang-1.apk` 保存，这是浏览器对本地文件的安全限制。点击后页面会通过提示条说明实际保存名，下载本身不受影响。
+- 下载：主按钮指向 GitHub Release 永久地址 `https://github.com/wengu130301/bjl/releases/download/v1.4/_._1.4.apk`（该地址由 GitHub 自动重定向到带签名的 CDN，长期有效），使用 `target="_blank" rel="noopener noreferrer"` 新窗口打开，并保留磁性吸附与悬停故障动效；按钮下方次级入口「在 GitHub 查看发布页 →」指向 `https://github.com/wengu130301/bjl/releases/tag/v1.4`。
+- 说明：跨域下载链接上的 `download` 属性会被浏览器忽略，因此主按钮未设置该属性，实际文件名由 GitHub 与浏览器决定；按钮下方保留「Android 安装包 · 需允许安装未知来源应用」提示，并补充一行「安装包托管在 GitHub Releases（v1.4）」来源说明。点击时提示条会提示正在从 GitHub Releases 打开安装包。
+- 离线备份：`downloads/yichuchang-1.apk` 仍保留在目录中，作为本地备份，不参与页面引用；站点其余内容仍可双击以 `file://` 离线打开。
 - 版式：桌面端封面通栏 + 下方「立绘 / 规格面板」两列等高；1100px 以下仍为通栏 + 两列；860px 以下改为单列堆叠；520px 以下封面改用 4:3 裁切以保留视觉主体。
 
 ## 说明

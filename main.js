@@ -724,11 +724,7 @@
   var dlBtn = $('.btn-download');
   if (dlBtn) {
     dlBtn.addEventListener('click', function () {
-      if (location.protocol === 'file:') {
-        toast('开始下载《异畜场·壹》安装包，本地打开时按文件名 yichuchang-1.apk 保存');
-      } else {
-        toast('开始下载《异畜场·壹》安装包 · 异畜场·壹_v1.4.apk');
-      }
+      toast('正在从 GitHub Releases 打开《异畜场·壹》v1.4 安装包…');
     });
   }
 
