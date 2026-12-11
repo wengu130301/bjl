@@ -706,4 +706,30 @@
     });
   });
 
+  /* ============================================================
+     12. 游戏板块：故障脉冲
+     ============================================================ */
+  var coverEl = $('.game-cover');
+  if (coverEl && !reduce) {
+    var glitchOff = null;
+    setInterval(function () {
+      coverEl.classList.add('is-glitching');
+      clearTimeout(glitchOff);
+      glitchOff = setTimeout(function () {
+        coverEl.classList.remove('is-glitching');
+      }, 240 + Math.random() * 220);
+    }, 5200);
+  }
+
+  var dlBtn = $('.btn-download');
+  if (dlBtn) {
+    dlBtn.addEventListener('click', function () {
+      if (location.protocol === 'file:') {
+        toast('开始下载《异畜场·壹》安装包，本地打开时按文件名 yichuchang-1.apk 保存');
+      } else {
+        toast('开始下载《异畜场·壹》安装包 · 异畜场·壹_v1.4.apk');
+      }
+    });
+  }
+
 })();
